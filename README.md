@@ -1,0 +1,1 @@
+# kalshi-signal-aggregator
